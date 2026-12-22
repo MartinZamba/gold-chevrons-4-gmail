@@ -1,0 +1,15 @@
+/*
+ * Icon follows a tooltip inside a switch. Match using attribute
+ * selector instead of per account generated classes
+ */
+[role="switch"][data-is-important="true"] > div:last-child {
+  background-image: url("assets/label_important_fill1_20px_outlined_YE.svg") !important;
+}
+
+/*
+ * Important marker in message view: icon is an inline SVG --> recolor it
+ * If the prefix stops matching, update the selector from Gail's new markup
+ */
+ button[aria-label] svg[viewBox="0 -960 960 960"] path[d^="M96-192L312-480"] {
+  fill: #fbbc04 !important;
+}
